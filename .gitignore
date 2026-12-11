@@ -1,0 +1,8 @@
+# The app and its animation engine are the product. They must never be committed here.
+app/
+worker/
+stage.html
+*.swift
+*.zip
+*.app/
+.DS_Store
