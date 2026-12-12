@@ -1,8 +1,41 @@
-# The app and its animation engine are the product. They must never be committed here.
+# This repo is the public product page. The app and its animation engine are the
+# product and must never be committed here, and nothing carrying a secret may be
+# either. These patterns are a guard against accidents, not a security control:
+# they have no effect on a file that is already tracked.
+
+# The app and the engine
 app/
 worker/
-stage.html
+Sources/
+Web/
+dist/
 *.swift
+stage.html
+stage*.html
+*.min.html
+# This repo is a README plus images. Any script here would be engine or worker code.
+*.js
+*.mjs
+*.ts
+
+# Build output
 *.zip
+*.dmg
+*.pkg
 *.app/
+
+# Secrets. wrangler.toml and .dev.vars hold the Pesapal keys and the signing key.
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+wrangler.toml
+*.pem
+*.p12
+*.cer
+*.mobileprovision
+
+# Internal notes, not for buyers
+CLAUDE.md
+
 .DS_Store

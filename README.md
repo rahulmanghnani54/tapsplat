@@ -4,7 +4,7 @@
 
 <p align="center"><b>Coming soon — USD 1.99, one time</b></p>
 
-<p align="center"><img src="assets/demo.gif" alt="TapSplat scenes playing over a dark screen: white paint splats land and drip, Pee Guy waters the screen from a cloud, a poop swings under the notch and drops, Cupid rings a heart, and a lovestruck couple appears" width="560"></p>
+<p align="center"><img src="assets/demo.gif" alt="TapSplat scenes playing over a dark screen: white paint splats land and drip, Pee Guy waters the screen from a cloud, a poop swings under the notch and drops, Cupid rings a heart, and a man's eyes turn to hearts as a woman walks past" width="560"></p>
 
 TapSplat is a tiny menu-bar prank app for MacBooks. Knock three times on your laptop and hand-drawn cartoons take over whatever is on screen, then fade away by themselves.
 
@@ -37,9 +37,13 @@ Everything is drawn on a see-through layer above your apps. Clicks pass straight
 
 ## Before you buy
 
-- **Needs a MacBook with Apple silicon** and macOS 13 or later. Intel and desktop Macs have no motion sensor, so only the keyboard shortcuts work there.
-- **It asks for your Mac password at launch.** That is only used to read the motion sensor.
+- **Needs a MacBook with Apple silicon** and macOS 13 or later. Intel and desktop Macs have no motion sensor, so the tapping cannot work there — every scene still plays from the menu and by shortcut.
+- **It asks for your Mac password each time you start it.** That is only used to read the motion
+  sensor. Skip the prompt and the app still runs — you just lose the tapping, not the scenes.
 - **One scene moves your mouse pointer.** Cursor Thief really does grab the real pointer for a few seconds. Nothing else touches your files, windows or typing.
+- **It is not signed with a paid Apple Developer ID yet,** so macOS blocks the first launch. You
+  let it through once in **System Settings → Privacy & Security**, with the **Open Anyway** button.
+  The download walks you through it.
 - **Tap detection relies on a sensor Apple doesn't officially support.** A future macOS update could stop the tapping working. Every scene would still play from the menu, and eight of them have keyboard shortcuts.
 
 ## Get it
@@ -49,6 +53,16 @@ download link are still being built — the buy button lands here when it actual
 
 This repository is the product page. The app itself is not included here; it will be delivered as a
 download after purchase.
+
+## Support and refunds
+
+Questions, problems or a refund: **tapsplat@gmail.com**.
+
+If TapSplat doesn't work on your Mac, ask within 30 days and you get your money back in full.
+There is no licence key to cancel and nothing to uninstall beyond dragging the app to the bin.
+
+The app itself collects nothing: no account, no ads, no analytics, and nothing it does leaves your
+Mac. When the shop opens, orders will be recorded only so downloads and refunds can be honoured.
 
 ---
 
