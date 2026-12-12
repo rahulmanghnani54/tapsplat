@@ -4,6 +4,8 @@
 
 <p align="center"><b>Coming soon — USD 1.99, one time</b></p>
 
+<p align="center"><img src="assets/demo.gif" alt="TapSplat scenes playing over a dark screen: white paint splats land and drip, Pee Guy waters the screen from a cloud, a poop swings under the notch and drops, Cupid rings a heart, and a lovestruck couple appears" width="560"></p>
+
 TapSplat is a tiny menu-bar prank app for MacBooks. Knock three times on your laptop and hand-drawn cartoons take over whatever is on screen, then fade away by themselves.
 
 ## Scenes
