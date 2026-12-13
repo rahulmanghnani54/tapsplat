@@ -38,8 +38,10 @@ Everything is drawn on a see-through layer above your apps. Clicks pass straight
 ## Before you buy
 
 - **Needs a MacBook with Apple silicon** and macOS 13 or later. Intel and desktop Macs have no motion sensor, so the tapping cannot work there — every scene still plays from the menu and by shortcut.
-- **It asks for your Mac password each time you start it.** That is only used to read the motion
-  sensor. Skip the prompt and the app still runs — you just lose the tapping, not the scenes.
+- **It may ask for your Mac password, and where it does, it asks every time you start it.** It only
+  ever needs it to read the motion sensor. It asks only when it cannot read that sensor directly — on
+  the Mac this was built and tested on, it never asked at all. Decline and the app still runs; you lose
+  the tapping, not the scenes.
 - **One scene moves your mouse pointer.** Cursor Thief really does grab the real pointer for a few seconds. Nothing else touches your files, windows or typing.
 - **It is not signed with a paid Apple Developer ID yet,** so macOS blocks the first launch. You
   let it through once in **System Settings → Privacy & Security**, with the **Open Anyway** button.
